@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Reparto de camisetas</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <h1>Reparto de camisetas</h1>
+      <p>Calcula cuánto debe pagar cada participante.</p>
+    </header>
+
+    <main>
+        <section id="participantes">
+            <h2>Participantes</h2>
+
+            <div class="entrada-nombre">
+                <label for="nombre">Nombre del participante:</label>
+
+                <input type="text" id="nombre" placeholder="Introduce un nombre" />
+
+                <button type="button" id="agregarNombre">Añadir participante</button>
+                </div>
+
+            <div class="lista-participantes">
+                <h3>Lista de participantes</h3>
+
+                <ul id="listaNombres"></ul>
+            </div>
+        </section>
+
+        <section id="camisetas">
+            <h2>Cantidad de camisetas</h2>
+
+            <div id="listaCamisetas"></div>
+
+            <button type="button" id="guardarCamisetas">Confirmar cantidades</button>
+        </section>
+      
+        <section id="precios">
+            <h2>Precios de las camisetas</h2>
+
+            <div id="listaPrecios"></div>
+
+            <button type="button" id="guardarPrecios">Guardar precios</button>
+            <p id="precioTotal"></p>
+        </section>
+     
+        <section id="reparto">
+            <h2>Precio pagado realmente</h2>
+
+            <label for="precioRealTotal">Introduce el importe total que has pagado:</label>
+
+            <input
+            type="number"
+            id="precioRealTotal"
+            min="0.01"
+            step="0.01"
+            placeholder="0.00"
+            >
+
+            <button type="button" id="calcularReparto">Calcular reparto</button>
+            <p id="mensajePrecio"></p>
+
+            <div id="resultados"></div>
+        </section>
+
+    </main>
+  </body>
+</html>
